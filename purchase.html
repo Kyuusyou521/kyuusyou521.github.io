@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hans">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Purchase - Kaisla Bakery</title>
-    <meta name="description" content="Today's bake at Kaisla Bakery: sourdough, rye, pulla and seed loaf with prices, weights and allergens, plus the pre-order form.">
-    <link rel="stylesheet" href="style.css">
+    <title>购买 - Kaisla 面包坊</title>
+    <meta name="description" content="Kaisla 面包坊今日面包：酸面团、黑麦、肉桂卷与种子面包的重量、价格、过敏原，以及预购表单。">
+    <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
 
 <header>
     <div class="page">
-        <a class="site-name" href="index.html">Kaisla Bakery</a>
+        <a class="site-name" href="index.html">Kaisla 面包坊</a>
         <nav>
             <ul>
-                <li><a href="purchase.html">Purchase</a></li>
-                <li><a href="workshop.html">Workshop</a></li>
-                <li><a href="about.html">About us</a></li>
-                <li><a href="zh/purchase.html" lang="zh-Hans">中文</a></li>
+                <li><a href="purchase.html">购买</a></li>
+                <li><a href="workshop.html">烘焙课</a></li>
+                <li><a href="about.html">关于我们</a></li>
+                <li><a href="../purchase.html" lang="en">English</a></li>
             </ul>
         </nav>
     </div>
@@ -27,169 +27,159 @@
 <main>
     <div class="page">
 
-        <p class="crumb"><a href="index.html">Home</a> › Purchase</p>
+        <p class="crumb"><a href="index.html">首页</a> › 购买</p>
 
-        <h1>Today's bake</h1>
+        <h1>今日面包</h1>
 
-        <p>Everything on this page was in the oven before seven. The list is updated
-           every morning at 7:00 and the weights are approximate, because every loaf
-           is shaped by hand.</p>
+        <p>这一页上的面包，七点前都已经出炉。清单每天早晨 7:00 更新，重量是近似值，因为每个面包都是手工整形的。</p>
 
-        <!-- ================= THE LIST ================= -->
-        <h2>On the shelf now</h2>
+        <!-- ================= 清单 ================= -->
+        <h2>现在货架上有</h2>
 
         <ul>
             <li>
-                <img src="assets/round.jpg"
-                     alt="A round country sourdough loaf cut open, showing large air pockets">
-                <strong>Country sourdough</strong> - <span class="price">8,50 &euro;</span>
-                <p class="meta">800 g · baked 05:20 · 14 left · wheat, rye</p>
+                <img src="../assets/round.jpg"
+                     alt="切开后能看到大孔洞的圆形乡村酸面团面包">
+                <strong>乡村酸面团</strong> —— <span class="price">8,50 &euro;</span>
+                <p class="meta">800 克 · 05:20 出炉 · 剩 14 个 · 小麦、黑麦</p>
             </li>
             <li>
-                <img src="assets/rye.jpg"
-                     alt="A dark rye loaf with one slice cut away, resting on a wooden board">
-                <strong>Dark rye</strong> - <span class="price">7,90 &euro;</span>
-                <p class="meta">900 g · baked 05:45 · 9 left · rye, barley malt</p>
+                <img src="../assets/rye.jpg"
+                     alt="木板上切去一片的深色黑麦面包">
+                <strong>深色黑麦</strong> —— <span class="price">7,90 &euro;</span>
+                <p class="meta">900 克 · 05:45 出炉 · 剩 9 个 · 黑麦、大麦麦芽</p>
             </li>
             <li>
-                <img src="assets/pulla.jpg"
-                     alt="Three braided cinnamon buns with pearl sugar on a wooden tray">
-                <strong>Pulla, three buns</strong> - <span class="price">6,50 &euro;</span>
-                <p class="meta">pack of 3 · baked 06:10 · 20 left · wheat, milk, egg</p>
+                <img src="../assets/pulla.jpg"
+                     alt="木托盘上撒了珍珠糖的三个辫状肉桂卷">
+                <strong>肉桂卷（三个装）</strong> —— <span class="price">6,50 &euro;</span>
+                <p class="meta">三个装 · 06:10 出炉 · 剩 20 份 · 小麦、牛奶、鸡蛋</p>
             </li>
             <li>
-                <img src="assets/hero.jpg"
-                     alt="Loaves lined up on the counter, one shelf already empty">
-                <strong>Seed loaf</strong> - <span class="price">9,20 &euro;</span>
-                <p class="meta">700 g · next bake on Thursday · <strong>Sold out today</strong></p>
+                <img src="../assets/hero.jpg"
+                     alt="柜台上排成一列的面包，其中一层货架已经空了">
+                <strong>种子面包</strong> —— <span class="price">9,20 &euro;</span>
+                <p class="meta">700 克 · 下一次周四烤 · <strong>今日售完</strong></p>
             </li>
         </ul>
 
-        <!-- ================= PRICES AND ALLERGENS ================= -->
-        <h2>Prices and allergens at a glance</h2>
+        <!-- ================= 价格与过敏原 ================= -->
+        <h2>价格与过敏原一览</h2>
 
         <table>
             <tr>
-                <th>Product</th>
-                <th>Weight</th>
-                <th>Price</th>
-                <th>Contains</th>
-                <th>Today</th>
+                <th>产品</th>
+                <th>重量</th>
+                <th>价格</th>
+                <th>含有</th>
+                <th>今日</th>
             </tr>
             <tr>
-                <td>Country sourdough</td>
-                <td>800 g</td>
+                <td>乡村酸面团</td>
+                <td>800 克</td>
                 <td>8,50 &euro;</td>
-                <td>Wheat, rye</td>
-                <td>Available</td>
+                <td>小麦、黑麦</td>
+                <td>有货</td>
             </tr>
             <tr>
-                <td>Dark rye</td>
-                <td>900 g</td>
+                <td>深色黑麦</td>
+                <td>900 克</td>
                 <td>7,90 &euro;</td>
-                <td>Rye, barley malt</td>
-                <td>Available</td>
+                <td>黑麦、大麦麦芽</td>
+                <td>有货</td>
             </tr>
             <tr>
-                <td>Pulla, three buns</td>
-                <td>pack of 3</td>
+                <td>肉桂卷（三个装）</td>
+                <td>三个装</td>
                 <td>6,50 &euro;</td>
-                <td>Wheat, milk, egg</td>
-                <td>Available</td>
+                <td>小麦、牛奶、鸡蛋</td>
+                <td>有货</td>
             </tr>
             <tr>
-                <td>Seed loaf</td>
-                <td>700 g</td>
+                <td>种子面包</td>
+                <td>700 克</td>
                 <td>9,20 &euro;</td>
-                <td>Wheat, sesame, sunflower seed</td>
-                <td>Sold out</td>
+                <td>小麦、芝麻、葵花籽</td>
+                <td>售完</td>
             </tr>
         </table>
 
-        <p class="meta">All prices include VAT 14 %. Last update 10.12.2026 at 7:00.</p>
+        <p class="meta">所有价格含 14 % 增值税。最后更新：2026 年 12 月 10 日 7:00。</p>
 
-        <h2>Allergens and ingredients</h2>
+        <h2>过敏原与配料</h2>
 
-        <p>Every loaf is made from four things: flour, water, salt and the starter we call Kaisla.
-           Nothing else goes in, so the list is short.</p>
+        <p>每个面包只有四样东西：面粉、水、盐，还有我们叫作 Kaisla 的老面。没有别的，所以清单很短。</p>
 
         <ul>
-            <li><strong>Wheat</strong> - country sourdough, pulla, seed loaf</li>
-            <li><strong>Rye</strong> - dark rye, country sourdough</li>
-            <li><strong>Barley malt</strong> - dark rye, for colour</li>
-            <li><strong>Milk and egg</strong> - pulla only</li>
-            <li><strong>Sesame</strong> - seed loaf crust</li>
+            <li><strong>小麦</strong> —— 乡村酸面团、肉桂卷、种子面包</li>
+            <li><strong>黑麦</strong> —— 深色黑麦、乡村酸面团</li>
+            <li><strong>大麦麦芽</strong> —— 深色黑麦，用来上色</li>
+            <li><strong>牛奶与鸡蛋</strong> —— 只有肉桂卷</li>
+            <li><strong>芝麻</strong> —— 种子面包的外皮</li>
         </ul>
 
-        <p>The flour is organic and stone ground, from a mill in Järvenpää. The starter is wheat
-           based and fed twice a day, so no loaf is completely gluten free. We bake in one small
-           room, so traces of sesame can appear in any product: tell us at the counter and we pack
-           your bread separately.</p>
+        <p>面粉是有机的石磨粉，来自耶尔文佩（Järvenpää）的一家磨坊。老面以小麦为基础，每天喂两次，所以没有完全无麸质的面包。我们只在一间小屋子里烤，任何产品都可能带一点芝麻的痕迹：在柜台告诉我们，我们会单独打包。</p>
 
-        <!-- ================= PRE-ORDER FORM ================= -->
-        <h2>Pre-order and pickup</h2>
+        <!-- ================= 预购表单 ================= -->
+        <h2>预购与自取</h2>
 
-        <p>No account needed. Three steps: choose what you want, choose a pickup time,
-           leave a name and a phone number. Payment is by link, MobilePay or cash at the counter.</p>
+        <p>不需要注册账号。三步：选要什么，选自取时间，留名字和电话。付款可以是链接、MobilePay，或柜台现金。</p>
 
-        <p class="note"><strong>Course version:</strong> this form is a design demo.
-           A working basket, payment and confirmation need a server, which is outside HTML and CSS,
-           so nothing is sent when the button is pressed.</p>
+        <p class="note"><strong>课程版本：</strong>这个表单只是设计演示。真正可用的购物篮、付款和确认需要服务器，这超出了 HTML 与 CSS 的范围，所以按下按钮不会有任何发送。</p>
 
         <form>
-            <label for="name">Name for the bag</label>
+            <label for="name">取货用的名字</label>
             <input id="name" name="name" type="text" required>
 
-            <label for="phone">Phone number</label>
+            <label for="phone">电话号码</label>
             <input id="phone" name="phone" type="tel" required>
 
-            <label for="item">What would you like?</label>
+            <label for="item">想订什么？</label>
             <select id="item" name="item">
-                <option>Country sourdough, 8,50 €</option>
-                <option>Dark rye, 7,90 €</option>
-                <option>Pulla, three buns, 6,50 €</option>
+                <option>乡村酸面团，8,50 €</option>
+                <option>深色黑麦，7,90 €</option>
+                <option>肉桂卷三个装，6,50 €</option>
             </select>
 
-            <label for="slot">Pickup time tomorrow</label>
+            <label for="slot">明天几点取？</label>
             <select id="slot" name="slot">
                 <option>8:00 - 9:00</option>
                 <option>9:00 - 10:00</option>
                 <option>10:00 - 11:00</option>
             </select>
 
-            <label for="payment">Payment</label>
+            <label for="payment">付款方式</label>
             <select id="payment" name="payment">
-                <option>Payment link by text message</option>
-                <option>MobilePay at pickup</option>
-                <option>Cash at the counter</option>
+                <option>短信发送付款链接</option>
+                <option>取货时用 MobilePay</option>
+                <option>柜台现金</option>
             </select>
 
-            <label for="note">Note for the baker (optional)</label>
+            <label for="note">给面包师的备注（可不填）</label>
             <textarea id="note" name="note" rows="3"></textarea>
 
-            <p><button class="btn" type="submit">Send pre-order</button></p>
+            <p><button class="btn" type="submit">发送预购</button></p>
         </form>
 
-        <p class="meta">Orders close at 16:00. Pickup is the next day between 8 and 11.
-           To change an order, call +358 40 123 4567 before 9:00.</p>
+        <p class="meta">16:00 截止下单。次日 8 点至 11 点自取。要改单请在 9:00 前致电 +358 40 123 4567。</p>
 
     </div>
 </main>
 
 <footer>
     <div class="page">
-        <p><strong>Kaisla Bakery</strong><br>
+        <p><strong>Kaisla 面包坊</strong><br>
            Harjtorpankatu 12, 00500 Helsinki<br>
            +358 40 123 4567 · hello@kaislabakery.fi</p>
 
         <ul>
-            <li><a href="purchase.html">Purchase</a></li>
-            <li><a href="workshop.html">Workshop</a></li>
-            <li><a href="about.html">About us</a></li>
-            <li><a href="zh/purchase.html" lang="zh-Hans">中文版本</a></li>
+            <li><a href="purchase.html">购买</a></li>
+            <li><a href="workshop.html">烘焙课</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="../purchase.html" lang="en">English version</a></li>
         </ul>
 
-        <p class="meta">© 2026 Kaisla Bakery. Student project DIG001T1AE. All prices include VAT 14 %.</p>
+        <p class="meta">© 2026 Kaisla 面包坊。DIG001T1AE 课程作业。所有价格含 14 % 增值税。</p>
     </div>
 </footer>
 
